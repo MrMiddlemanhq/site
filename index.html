@@ -11,7 +11,7 @@
 <link rel="canonical" href="https://themiddlehq.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232340F0'/%3E%3Crect x='15' y='6' width='2' height='20' fill='white'/%3E%3C/svg%3E">
 <meta property="og:title" content="The Middle">
-<meta property="og:description" content="We know who is good at marketing, and we introduce you. The provider pays us.">
+<meta property="og:description" content="Stop guessing which marketing agency to trust. Get one checked agency, introduced free. If nobody fits, you hear it straight.">
 <meta property="og:url" content="https://themiddlehq.com/">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -90,6 +90,7 @@ h3 { font-weight: 700; font-size: 1.25rem; line-height: 1.2; }
 .steps li { counter-increment: s; border: 1px solid var(--line); border-radius: 14px; padding: 1.4rem; background: var(--bg); display: flex; flex-direction: column; gap: 0.5rem; }
 .steps li::before { content: counter(s); font-family: var(--display); font-weight: 800; width: 2.1rem; height: 2.1rem; border-radius: 50%; background: var(--fg); color: var(--bg); display: grid; place-items: center; margin-bottom: 0.4rem; }
 .steps p { color: var(--muted); }
+.steps.plain li::before { display: none; }
 @media (max-width: 52rem) { .steps { grid-template-columns: 1fr; } }
 .after { margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: 0.9rem 1.25rem; align-items: center; }
 
@@ -167,7 +168,7 @@ footer details p { margin-top: 0.6rem; max-width: 46rem; }
     <a class="mark" href="#top">The <i></i> Middle</a>
     <nav class="nav" aria-label="Main">
       <a href="#how">For businesses</a>
-      <a href="#checks">What we check</a>
+      <a href="#checks">What I check</a>
       <a href="#providers">For agencies</a>
       <a href="#questions">Questions</a>
       <a href="/call" target="_blank" rel="noopener">Book a call</a>
@@ -179,131 +180,112 @@ footer details p { margin-top: 0.6rem; max-width: 46rem; }
 <main id="top">
   <section class="wrap hero">
     <div>
-      <p class="eyebrow">The deal gets done in the middle</p>
-      <h1>The right marketing agency, introduced to you for free.</h1>
-      <p class="sub">Tell us what you need and we introduce you to one agency we've already checked. Your business pays us nothing, now or later. The agency pays us, and you're told that before you speak to anyone.</p>
+      <p class="eyebrow">For businesses that spend on marketing</p>
+      <h1>Stop guessing which marketing agency to trust.</h1>
+      <p class="sub">Every agency says they get results. You find out after you've paid. I introduce you to one agency with proof it works for businesses like yours, or I tell you nobody fits. Free for you.</p>
       <div class="acts">
         <a class="btn" href="#contact" data-side="business">Request a free introduction</a>
         <a class="tlink" href="/call" target="_blank" rel="noopener">Book a 15 minute call</a>
         <span>or email <a href="mailto:enquire@themiddlehq.com">enquire@themiddlehq.com</a></span>
       </div>
-      <ul class="chips" aria-label="In short"><li>Free for businesses</li><li>No obligation</li><li>Fast reply</li></ul>
-      <p class="prov">Run an agency or sell a service to businesses? <a class="tlink" href="#providers">Partner with us</a></p>
+      <ul class="chips" aria-label="In short"><li>Free for businesses</li><li>One agency, not a list</li><li>An honest no if nobody fits</li></ul>
+      <p class="prov">Run an agency? <a class="tlink" href="#providers">See how it works for you</a></p>
     </div>
-    <aside class="glance" aria-label="At a glance">
-      <h2>At a glance</h2>
+    <aside class="glance" aria-label="What you get">
+      <h2>What you get</h2>
       <dl>
-        <div><dt>Cost to your business</dt><dd><b>£0</b> Always</dd></div>
-        <div><dt>Who pays us</dt><dd>The agency, and only on their side</dd></div>
-        <div><dt>What you get</dt><dd>One checked name, introduced in writing</dd></div>
-        <div><dt>Reply time</dt><dd>Fast. We reply, and call if you leave a number</dd></div>
-        <div><dt>Obligation</dt><dd>None. You decide</dd></div>
+        <div><dt>Cost</dt><dd><b>£0</b> Always</dd></div>
+        <div><dt>The agency</dt><dd>One, checked for proof, matched to your problem</dd></div>
+        <div><dt>The reason</dt><dd>Why they fit, in plain words</dd></div>
+        <div><dt>Pressure</dt><dd>None. Say no and nobody chases you</dd></div>
       </dl>
     </aside>
   </section>
 
-  <section class="panel" id="how">
+  <section class="panel" id="problem">
     <div class="wrap block">
-      <p class="eyebrow">How it works</p>
-      <h2>Three steps, and none of them cost you anything.</h2>
-      <ol class="steps">
-        <li><h3>Tell us what you need</h3><p>What you're spending on, and what you want from it. Four boxes on a form, or an email.</p></li>
-        <li><h3>Get one name, and why</h3><p>We come back with one agency that fits, the reason we picked them, and the fact that they pay us.</p></li>
-        <li><h3>We introduce you</h3><p>One email with both of you copied in. You speak to them directly and you decide. We step back.</p></li>
-      </ol>
-      <div class="after"><a class="btn" href="#contact" data-side="business">Request a free introduction</a><a class="tlink" href="#book">or book a 15 minute call</a></div>
+      <p class="eyebrow">The problem</p>
+      <h2>Choosing an agency is a gamble.</h2>
+      <ul class="steps plain">
+        <li><h3>They all sound the same</h3><p>Every website promises growth and results. None of them tells you which agency is right for your business.</p></li>
+        <li><h3>You find out too late</h3><p>You only learn whether they work after you've signed and paid. By then it's your money and your time.</p></li>
+        <li><h3>You can't check it yourself</h3><p>Reviews, clients and track record take hours to dig through, and you've got a business to run.</p></li>
+      </ul>
     </div>
   </section>
 
-  <section class="wrap block" id="free">
-    <p class="eyebrow">What you get, free</p>
-    <h2>A plain comparison, and a promise you can hold us to.</h2>
+  <section class="wrap block" id="how">
+    <p class="eyebrow">For businesses</p>
+    <h2>You get the answer without the hours of checking.</h2>
+    <ol class="steps">
+      <li><h3>Tell me what isn't working</h3><p>What you spend and what you want from it. A short form, an email or a call.</p></li>
+      <li><h3>Get one agency, and why</h3><p>The agency that fits, the reason, and the fact that they pay me. If nobody fits, I say so.</p></li>
+      <li><h3>Speak to them directly</h3><p>One email with you both copied in. You decide. I step back.</p></li>
+    </ol>
     <div class="two">
       <div class="card">
         <h3>Free for your business</h3>
         <ul class="tick">
-          <li>A one page comparison of agency prices and fit for what you need</li>
-          <li>If the agency we match you with offers a free audit, we ask for it on your behalf</li>
           <li>One checked agency, introduced in writing</li>
-        </ul>
-        <h3 style="margin-top:1.4rem">Our promise to businesses</h3>
-        <ul class="tick">
-          <li>No chasing. Your details go to one agency only. Say no and nobody chases you.</li>
-          <li>An honest no. If none fit, we tell you rather than push one.</li>
+          <li>A one page comparison of agency prices and fit for what you need</li>
+          <li>If the agency offers a free audit, I ask for it on your behalf</li>
         </ul>
       </div>
       <div class="card">
-        <h3>Our promise to agencies</h3>
+        <h3>Protection for you</h3>
         <ul class="tick">
-          <li>Fit. If an introduction doesn't meet your fit criteria, it doesn't count, and your free first one stays free.</li>
-          <li>Show up. If they don't turn up to the booked call, it doesn't count. We rebook or replace it.</li>
+          <li>No chasing. Your details go to one agency only. Say no and nobody chases you.</li>
+          <li>An honest no. If none fit, I tell you rather than push one.</li>
+          <li>You're told who pays me before you speak to anyone.</li>
         </ul>
-        <p class="note">None of this promises what an agency will deliver. It covers what we do. You're told who pays us before you speak to anyone.</p>
       </div>
     </div>
     <div class="after"><a class="btn" href="#contact" data-side="business">Request a free introduction</a><a class="tlink" href="/call" target="_blank" rel="noopener">or book a 15 minute call</a></div>
   </section>
 
-  <section class="wrap block" id="checks">
-    <p class="eyebrow">What we check</p>
-    <h2>An introduction is only worth something if somebody checked first.</h2>
-    <div class="two">
-      <div class="card">
-        <h3>Before we introduce an agency</h3>
-        <ul class="tick">
-          <li>Named clients we can look up ourselves</li>
-          <li>Results they've published, with dates</li>
-          <li>What they charge and who they're wrong for</li>
-          <li>A written agreement with us, so the terms are clear</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Before we introduce a business</h3>
-        <ul class="tick">
-          <li>They already spend on marketing</li>
-          <li>They have a problem this agency actually solves</li>
-          <li>The person we're speaking to holds the budget</li>
-          <li>They've said yes to being introduced</li>
-        </ul>
-      </div>
-    </div>
-    <p class="note">The Middle started in 2026. We don't have a wall of logos to show you yet, so we're showing you how we check instead.</p>
-  </section>
-
   <section class="panel" id="providers">
     <div class="wrap block split">
       <div>
-        <p class="eyebrow">For providers</p>
-        <h2>You're good at the work. We bring you businesses that already spend.</h2>
-        <p class="lead">We only introduce a business once we've checked it has a budget and a need for what you do. You get one introduction in writing, with the background. You don't get a spreadsheet of names.</p>
-        <div class="after"><a class="btn" href="#contact" data-side="provider">Become a partner</a><span class="or">or email <a href="mailto:partner@themiddlehq.com">partner@themiddlehq.com</a></span></div>
+        <p class="eyebrow">For agencies</p>
+        <h2>Meet businesses that already have the budget.</h2>
+        <p class="lead">Chasing people who were never going to buy wastes your time. I introduce businesses that already spend on marketing, have a problem you solve, and have said yes to being introduced. You pay when they become a client, not before.</p>
+        <div class="after"><a class="btn" href="#contact" data-side="provider">Work with me</a><span class="or">or email <a href="mailto:partner@themiddlehq.com">partner@themiddlehq.com</a></span></div>
       </div>
       <ul class="tick">
-        <li>We work on your partner or referral terms, in writing</li>
-        <li>Every lead is registered with you before the introduction</li>
-        <li>The business knows you pay us. Nothing is hidden</li>
-        <li>You run your own sales process. We step back</li>
-        <li>Nothing up front and no retainer</li>
+        <li>Businesses with a confirmed budget and a problem you solve, before you spend a minute on them</li>
+        <li>The background on each one, so your first call starts informed</li>
+        <li>You pay only when they become a client: a share of the retainer, on your published terms, in writing</li>
+        <li>Fit: if an introduction doesn't meet your criteria, it doesn't count</li>
+        <li>Show up: if they miss the booked call, I rebook or replace it</li>
+        <li>Nothing up front, and your first introduction is free</li>
       </ul>
     </div>
   </section>
 
-  <section class="wrap block split who">
-    <div>
-      <p class="eyebrow">Who you deal with</p>
-      <h2>One person, start to finish.</h2>
-      <dl>
-        <div><dt>Your contact</dt><dd>Yacine, Founder. He handles every introduction himself.</dd></div>
-        <div><dt>Businesses</dt><dd><a href="mailto:enquire@themiddlehq.com">enquire@themiddlehq.com</a></dd></div>
-        <div><dt>Agencies</dt><dd><a href="mailto:partner@themiddlehq.com">partner@themiddlehq.com</a></dd></div>
-        <div><dt>Based</dt><dd>United Kingdom. Since 2026.</dd></div>
-      </dl>
+  <section class="wrap block" id="checks">
+    <p class="eyebrow">Why you can trust the match</p>
+    <h2>Proof first, so you don't take anyone's word for it.</h2>
+    <div class="two">
+      <div class="card">
+        <h3>Before you hear about an agency, it has shown me</h3>
+        <ul class="tick">
+          <li>At least 30 independent reviews, from outside their own site</li>
+          <li>Named clients I can look up, with results and dates</li>
+          <li>Years of trading, not months</li>
+          <li>Referral terms they publish, and a written agreement</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Before an agency hears about you, I know</h3>
+        <ul class="tick">
+          <li>You already spend on marketing, so their time is never wasted</li>
+          <li>You have a problem they actually solve</li>
+          <li>You hold the budget</li>
+          <li>You've said yes. Nothing goes to them without it</li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <p class="eyebrow">Introductions we don't make</p>
-      <p class="no"><s>Gambling.</s> <s>Alcohol.</s> <s>Insurance.</s> <s>Interest based finance.</s></p>
-      <p class="note">If that's your business, we're not the right people. Better you hear it now than three emails in.</p>
-    </div>
+    <p class="note">I'm the person in the middle, not an agency, so I have no reason to push the wrong one. Introductions I don't make: gambling, alcohol, insurance and interest based finance.</p>
   </section>
 
   <section class="panel" id="questions">
@@ -313,21 +295,22 @@ footer details p { margin-top: 0.6rem; max-width: 46rem; }
       <div class="qa">
         <div>
           <p class="eyebrow">If you're a business</p>
-          <details open><summary>Is it really free for my business?</summary><p>Yes. You pay us nothing, whether you hire the agency or not. If you do go on to work with them, they pay us a share on their side.</p></details>
-          <details><summary>If they pay you, why should I trust the recommendation?</summary><p>Fair question. That's why you're told who pays us before you speak to anyone. A bad introduction costs us your trust, which is the only thing we've got. If nobody we know fits, we'll tell you that.</p></details>
-          <details><summary>Does it make the agency dearer for me?</summary><p>It shouldn't. Our share comes out of the agency's side under their partner terms. Ask them for their normal price and compare.</p></details>
-          <details><summary>Why not just search for an agency?</summary><p>You can, and for plenty of people that's enough. What you get here is one name and the reason, from someone who has already done the checking.</p></details>
-          <details><summary>What kind of agencies do you introduce?</summary><p>Marketing first, starting with SEO and content. More as we add them, and only once we've checked them.</p></details>
-          <details><summary>What happens to my details?</summary><p>They stay with us until you say yes to an introduction. Then they go to that one agency and nobody else.</p></details>
+          <details open><summary>Is it really free for my business?</summary><p>Yes. You pay me nothing, whether you hire the agency or not. If you do go on to work with them, they pay me a share on their side.</p></details>
+          <details><summary>What if I pick the wrong agency?</summary><p>You're not picking from a list. Someone straight has already done the checking, so you start with one agency that fits your problem, and you're told why. If it isn't right after the first call, say so and nobody chases you. If nobody I know fits, I tell you that instead of pushing one.</p></details>
+          <details><summary>Why not just search for an agency?</summary><p>You can, and plenty of people do. The hard part isn't finding agencies. It's knowing which one will get results for a business like yours, and finding out only after you've signed. Every agency's website says the same things. I check the parts they can't write themselves: reviews from outside their site, clients I can look up, how long they've traded and what they charge. Then you get one name, the reason, and my honest view.</p></details>
+          <details><summary>If they pay you, why should I trust the recommendation?</summary><p>Fair question. That's why you're told who pays me before you speak to anyone. A bad introduction costs me your trust, which is all I've got. I only introduce agencies that meet the standard above, and if nobody fits, I'll tell you that.</p></details>
+          <details><summary>Does it make the agency dearer for me?</summary><p>It shouldn't. My share comes out of the agency's side under their referral terms. Ask them for their normal price and compare.</p></details>
+          <details><summary>What kind of agencies do you introduce?</summary><p>Marketing first, starting with SEO and content. More as I add them, and only once I've checked them.</p></details>
+          <details><summary>What happens to my details?</summary><p>They stay with me until you say yes to an introduction. Then they go to that one agency and nobody else.</p></details>
         </div>
         <div>
-          <p class="eyebrow">If you're a provider</p>
-          <details><summary>How do you get paid?</summary><p>On your partner or referral terms, agreed in writing before the first introduction.</p></details>
+          <p class="eyebrow">If you're an agency</p>
+          <details><summary>How do you get paid?</summary><p>A share of the client's retainer, on your published referral terms. We agree them in writing before the first introduction.</p></details>
           <details><summary>How do you check a business is worth our time?</summary><p>Public signs that they're already spending, like live ads, marketing hires and filed accounts. Then a conversation with the person who holds the budget.</p></details>
           <details><summary>Will you send us volume?</summary><p>No. A few introductions that have been checked, not a list to work through.</p></details>
-          <details><summary>Do you work with our competitors?</summary><p>We may know more than one provider in the same field. Each business is introduced to one of them, the one that fits.</p></details>
-          <details><summary>We don't have a partner programme. Is that a problem?</summary><p>No. A short written referral agreement does the same job.</p></details>
-          <details><summary>How long have you been going?</summary><p>Since 2026. Your message goes to the founder and gets a fast reply.</p></details>
+          <details><summary>Do you work with our competitors?</summary><p>I may know more than one agency in the same field. Each business is introduced to one of them, the one that fits.</p></details>
+          <details><summary>We don't have a partner programme. Is that a problem?</summary><p>If you don't publish referral terms, we'll need to agree them in writing first. A short referral agreement does the job.</p></details>
+          <details><summary>How long have you been going, and who do you introduce?</summary><p>I started The Middle in 2026, so I won't pretend to a long track record. What I can show is the bar an agency has to clear before I introduce it: at least 30 independent reviews, named clients with results you can check, years of trading, and referral terms they publish. If an agency can't show those, I don't introduce it.</p></details>
         </div>
       </div>
     </div>
